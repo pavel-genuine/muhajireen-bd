@@ -223,11 +223,9 @@ const About = (props) => {
                             </div>
 
                             <h3>
-                                Thoughtful
-                                <br />
-                                Spaces.
-                                <br />
-                                Meaningful Lives.
+
+
+                                Secure A Better Future <br /> For Your Family
                             </h3>
 
                             <div className="mc-card-bottom">

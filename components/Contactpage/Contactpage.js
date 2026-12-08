@@ -243,7 +243,17 @@ export default function ContactUsPage() {
 
                                         <div>
                                             <small>CALL OUR TEAM</small>
-                                            <strong>+8801715102130</strong>
+                                            <strong>
+                                                <a style={{ color: '#3c3a3a' }} href="tel:+8801716813926" target="_blank" rel="noopener noreferrer">
+                                                    +8801716813926
+                                                </a>
+                                            </strong>
+                                            <strong>
+                                                <a style={{ color: '#3c3a3a' }} href="tel:+8801895681515" target="_blank" rel="noopener noreferrer">
+                                                    +8801895681515
+                                                </a>
+                                            </strong>
+
                                         </div>
                                     </div>
 
@@ -257,7 +267,14 @@ export default function ContactUsPage() {
 
                                         <div>
                                             <small>EMAIL ADDRESS</small>
-                                            <strong>info@muhajireen.com.bd</strong>
+                                            <a
+                                                href="mailto:info@muhajireen.com.bd"
+                                                style={{ color: '#3c3a3a' }}
+
+
+                                            >
+                                                <strong>info@muhajireen.com.bd</strong>
+                                            </a>
                                         </div>
                                     </div>
 

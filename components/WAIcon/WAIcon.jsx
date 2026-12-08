@@ -3,7 +3,7 @@
 import React, { useRef } from "react";
 
 export default function WAIcon({
-  phoneNumber = "8801715102130",
+  phoneNumber = "8801716813926",
   message = "Hello! I am interested in Muhajireen Land Share.",
   buttonText = "Speak With Us",
 }) {

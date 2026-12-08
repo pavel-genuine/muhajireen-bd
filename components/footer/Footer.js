@@ -22,8 +22,9 @@ const projectLinks = [
 
 const contactInfo = {
   address: "Uttara View,Ashulia Model Town, Dhaka, Bangladesh",
-  phone: "+8801715102130",
-  email: "info@MUHAJIREEN.com",
+  phone1: "+8801716813926",
+  phone2: "+8801895681515",
+  email: "info@muhajireen.com.bd",
 };
 
 const socialLinks = [
@@ -80,11 +81,11 @@ export default function Footer() {
           <div className="uv-footer-brand">
             <Link href="/" className="uv-footer-logo">
 
-              <img style={{ width: '70%', margin: '20px' }} src={'/images/logo.png'} alt="Uttara View Logo" />
+              <img style={{ width: '70%', marginBottom: '10px' }} src={'/images/logo.png'} alt="Uttara View Logo" />
 
               <span className="uv-logo-text">
 
-                <small>LIVE BEYOND ORDINARY</small>
+                <small style={{ color: '#f36a22' }} >Secure A Better Future For Your Family</small>
               </span>
             </Link>
 
@@ -152,11 +153,18 @@ export default function Footer() {
             </div>
 
             <a
-              href={`tel:${contactInfo.phone.replace(/\s/g, "")}`}
+              href={`tel:${contactInfo.phone1.replace(/\s/g, "")}`}
               className="uv-contact-item"
             >
               <span className="uv-contact-icon">↗</span>
-              <p style={{ color: 'var(--uv-text)' }}>{contactInfo.phone}</p>
+              <p style={{ color: 'var(--uv-text)' }}>{contactInfo.phone1}</p>
+            </a>
+            <a
+              href={`tel:${contactInfo.phone2.replace(/\s/g, "")}`}
+              className="uv-contact-item"
+            >
+              <span className="uv-contact-icon">↗</span>
+              <p style={{ color: 'var(--uv-text)' }}>{contactInfo.phone2}</p>
             </a>
 
             <a
