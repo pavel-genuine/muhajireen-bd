@@ -4,10 +4,21 @@ export default class MyDocument extends Document {
   render() {
     return (
       <Html>
+
         <Head>
-          <link rel="preconnect" href="https://fonts.googleapis.com" />
-          <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="true" />
-          <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet" />
+          <title>MUHAJIREEN Consultant Ltd</title>
+          <meta
+            name="description"
+            content="Thoughtful Spaces, Meaningful Lives"
+          />
+          <link rel="icon" type="image/png" href="/images/icon.png" />
+          <link rel="apple-touch-icon" href="/images/icon.png" />
+          {/* Open Graph Tags */}
+          <meta property="og:title" content="MUHAJIREEN Consultant Ltd" />
+          <meta property="og:description" content="Secure A Better Future For Your Family" />
+          <meta property="og:url" content="" />
+          <meta property="og:site_name" content="MUHAJIREEN Consultant Ltd" />
+          <meta property="og:image" content="https://muhajireen-bd.vercel.app/images/icon.png" />
         </Head>
         <body>
           <Main />
